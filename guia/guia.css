@@ -1,0 +1,46 @@
+/* Sistema de guías Meraki Flow para celular. Lámina de 1080 px de ancho: a 390 px todo se ve al 36%.
+   Texto 44 = 16 px en el celular. Nota 36 = 13 px. No bajar de ahí. */
+@font-face{font-family:Gabarito;src:url(../copiar/Gabarito.woff2);font-weight:400 900}
+@font-face{font-family:Figtree;src:url(../copiar/Figtree.woff2);font-weight:300 900}
+@page{size:1080px 1920px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 44px/1.42 Figtree;color:var(--marino);width:1080px;hyphens:none;font-variant-ligatures:none}
+svg{display:block;overflow:visible}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.p{position:relative;width:1080px;height:1920px;overflow:hidden;break-after:page;display:flex;flex-direction:column;padding:100px 84px 88px}
+.p:last-child{break-after:auto}
+.p>*{position:relative}
+.marino{background:var(--marino);color:var(--cal)}.indigo{background:var(--indigo);color:var(--cal)}
+.bruma{background:var(--bruma);color:var(--marino)}.brasa{background:var(--brasa);color:var(--marino)}.cal{background:var(--cal);color:var(--marino)}
+h1,h2,h3,.g{font-family:Gabarito;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:196px;line-height:.9}h2{font-size:122px;line-height:1}
+h3{font-size:56px;line-height:1.08;letter-spacing:-.01em}
+.sub{font:500 54px/1.2 Gabarito;letter-spacing:-.01em;text-wrap:balance}
+.nota{font-size:36px;line-height:1.4}
+.abs{position:absolute!important}
+.abajo{margin-top:auto}
+/* filas con una marca a la izquierda */
+.filas>div{display:grid;grid-template-columns:var(--m,84px) 1fr;gap:32px;padding:var(--f,36px) 0;border-top:3px solid color-mix(in srgb,currentColor 24%,transparent)}
+.filas h3+p{margin-top:12px}
+.caja{border-radius:44px;padding:52px}
+.boton{display:inline-block;background:var(--brasa);color:var(--marino);font:700 46px/1 Gabarito;padding:34px 52px;border-radius:99px;text-decoration:none}
+.eti{display:inline-block;align-self:flex-start;background:var(--brasa);color:var(--marino);font:700 38px/1 Gabarito;padding:20px 32px;border-radius:99px}
+/* texto para copiar: siempre texto real, una línea del .txt por párrafo */
+.copiar p{min-height:.62em}
+.copiar .tit{font-weight:700}
+.trazo{display:flex;gap:18px;align-items:center}.trazo>*{flex:1}
+.trazo i{height:9px;border-radius:9px;background:currentColor}
+/* reloj de avance */
+.av{position:absolute!important;right:60px;bottom:56px;width:104px;height:104px}
+.av b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 36px Gabarito}
+/* charla */
+.bur{max-width:86%;padding:30px 38px;border-radius:40px;margin-top:24px;line-height:1.35}
+.bur.yo{margin-left:auto}
+.onda{display:flex;gap:9px;align-items:center;width:520px;height:64px}.onda i{flex:1;background:currentColor;border-radius:9px}
+
+html{background:#0D1840;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0 auto}
+.bajar{display:block;padding:56px;text-align:center;background:#0D1840;color:#F4F3EE;font:700 46px/1.2 Gabarito}
+a:focus-visible{outline:8px solid currentColor;outline-offset:8px}
+@media (min-width:1081px){body{zoom:.46}}
